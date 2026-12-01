@@ -141,16 +141,15 @@ const raw: Brand[] = [
 		description:
 			'Ilio Smeraldo is a Florence and Tuscany-made brand built around local artisan craftsmanship, using Italian leather and locally sourced materials. With a collaborative, creator-led identity, the brand blends heritage techniques with a modern, insider fashion point of view.'
 	},
-
-	{
-		id: 14,
-		name: 'Arrita Studio',
-		image: arrita,
-		category: ['rtw'],
-		joorLink: '',
-		description:
-			'Founded in 2022, Arrita Studio creates womenswear defined by thoughtful silhouettes, refined textures and understated femininity. With an emphasis on lasting quality over trends, the brand balances strength and softness through carefully sourced materials and a quiet, considered approach to contemporary dressing.'
-	},
+	// {
+	// 	id: 14,
+	// 	name: 'Arrita Studio',
+	// 	image: arrita,
+	// 	category: ['rtw'],
+	// 	joorLink: '',
+	// 	description:
+	// 		'Founded in 2022, Arrita Studio creates womenswear defined by thoughtful silhouettes, refined textures and understated femininity. With an emphasis on lasting quality over trends, the brand balances strength and softness through carefully sourced materials and a quiet, considered approach to contemporary dressing.'
+	// },
 	{
 		id: 15,
 		name: 'Baro Lucas',
@@ -178,15 +177,15 @@ const raw: Brand[] = [
 		description:
 			'Led by Karole Salamoun, K Salamoon carries forward a family jewelry legacy dating back to 1907. Blending more than a century of savoir-faire with a contemporary and responsible approach, the house creates fine jewelry with a focus on craftsmanship, considered sourcing and enduring design.'
 	},
-	{
-		id: 18,
-		name: 'Laquan Smith',
-		image: laquan,
-		category: ['rtw'],
-		joorLink: '',
-		description:
-			'Founded by Queens-born designer LaQuan Smith, the New York label has become known for its bold, confident approach to luxury womenswear. Formally launched in 2013, the brand combines sculpted silhouettes and meticulous craftsmanship with an unapologetically glamorous sensibility, with its collections headquartered and manufactured in New York City.'
-	},
+	// {
+	// 	id: 18,
+	// 	name: 'Laquan Smith',
+	// 	image: laquan,
+	// 	category: ['rtw'],
+	// 	joorLink: '',
+	// 	description:
+	// 		'Founded by Queens-born designer LaQuan Smith, the New York label has become known for its bold, confident approach to luxury womenswear. Formally launched in 2013, the brand combines sculpted silhouettes and meticulous craftsmanship with an unapologetically glamorous sensibility, with its collections headquartered and manufactured in New York City.'
+	// },
 	{
 		id: 19,
 		name: 'Lehona',

@@ -3,7 +3,7 @@
 	import Swiper from 'swiper/bundle';
 	import 'swiper/css';
 	import partnerships from '$lib/data/partnerships';
-	import ChevB from '$lib/assets/icons/chev-b.svelte';
+	import ChevB from '$lib/assets/icons/chevv.svelte';
 	let index = $state(0);
 
 	onMount(() => {
@@ -197,7 +197,7 @@
 		transform: rotate(180deg);
 	}
 	button :global(svg) {
-		width: 24rem;
+		width: 80rem;
 		@media (width < 770px) {
 			width: 16rem;
 		}

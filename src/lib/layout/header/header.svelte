@@ -7,6 +7,9 @@
 	let menuOpened = $state(false);
 	let headerHidden = $state(false);
 
+	const isActive = (href: string) =>
+		page.url.pathname === href || page.url.pathname.startsWith(href + '/');
+
 	$effect(() => {
 		if (page.url.pathname) menuOpened = false;
 		let lastY = window.scrollY;
@@ -34,12 +37,12 @@
 
 <header id="h" style:opacity="0" class:hidden={headerHidden && !menuOpened}>
 	<div class="l d-o">
-		<a href="/brands">brands</a>
-		<a href="/services">services</a>
-		<a href="/partnerships">partnerships</a>
+		<a href="/brands" class:active={isActive('/brands')}>brands</a>
+		<a href="/services" class:active={isActive('/services')}>services</a>
+		<a href="/partnerships" class:active={isActive('/partnerships')}>partnerships</a>
 	</div>
 	<div class="r d-o">
-		<a href="/contact">contact us</a>
+		<a href="/contact" class:active={isActive('/contact')}>contact us</a>
 	</div>
 
 	<button
@@ -87,6 +90,9 @@
 		/* font-size: 15rem; */
 		text-transform: uppercase;
 		font-weight: 450;
+		&.active {
+			font-weight: bold;
+		}
 	}
 	button {
 		display: flex;

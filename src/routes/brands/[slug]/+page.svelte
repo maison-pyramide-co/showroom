@@ -49,7 +49,9 @@
 		<p class="brand_desc">{brand.description}</p>
 	{/key}
 
-	<h3>EXPLORE {categoryLabel} BRANDS</h3>
+	<a class="btn" href="mailto:showroom@maisonpyramide.com">BOOK AN APPOINTMENT</a>
+
+	<h3>EXPLORE OTHER {categoryLabel} BRANDS</h3>
 	<ul>
 		{#each related as item, i (item.id)}
 			<li>
@@ -102,6 +104,20 @@
 		margin-top: 24rem;
 		@media (width < 770px) {
 			width: 290rem;
+		}
+	}
+	.btn {
+		width: fit-content;
+		margin-inline: auto;
+		margin-top: 40rem;
+		display: block;
+		font-size: 14rem;
+		padding: 4rem 24rem;
+		border-radius: 99rem;
+		border: 1px solid black;
+		@media (width < 770px) {
+			margin-top: 40rem;
+			align-self: center;
 		}
 	}
 	h3 {

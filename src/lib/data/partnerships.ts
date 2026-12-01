@@ -7,20 +7,17 @@ import p5 from '$lib/assets/images/partnerships/p5.webp';
 const partnerships = [
 	{
 		id: 1,
-		name: 'SAUDI100 BRANDS',
+		name: 'SAUDI 100 BRANDS',
 		description:
-			'Powering the next generation of Saudi fashion talent through expert guidance, mentorship, and global market opportunities.',
+			'Across multiple seasons of Saudi 100 Brands, the Saudi Fashion Commission’s flagship brand development programme, we have guided Saudi designers through strategy, mentorship, wholesale development and international market access, creating the exposure and capabilities needed to grow locally and globally.',
 		client: 'SAUdi FASHION COMMISSION',
-		country: 'KSA',
+		country: 'SAUDI ARABIA',
 		services: [
-			'Programming',
-			'Brand Building Mentoring',
-			'Program Operations Management ',
-			'Vendor Management ',
-			'Talent Booking & Management ',
-			'Experiential Activations Ideation & Execution',
-			'Branding & Creative Content',
-			'Digital and Social Media Management'
+			'Programming & Mentorship',
+			'Brand Strategy & Development',
+			'Wholesale Development & Market Expansion',
+			'Retail Activations',
+			'Public Relations'
 		],
 		image: p1,
 		width: 420
@@ -29,20 +26,15 @@ const partnerships = [
 		id: 2,
 		name: 'MADRID FASHION WEEK',
 		description:
-			'Expanding Madrid Fashion Week’s reach into the Middle East, MP Showroom connects selected designers with key industry players across the region and wider EMEA market.',
-		client: 'MADRID FASHION WEEK',
+			'Our partnership with Mercedes-Benz Fashion Week Madrid connects Spanish designers with buyers, editors and industry leaders across the Middle East, Europe and the UK. Through the MP Showroom Prize, selected designers gain Paris market access and strategic guidance on commercial potential, creative identity and responsible design.',
+		client: 'IFEMA MADRID',
 		services: [
-			'International Buyer & Media Guestlist Curation',
-			'Guest Operational Management',
-			'Programming',
-			'MP Showroom Prize Design & Jury Evaluation',
-			'Selection of Prize Winners',
-			'Collection Reviews & Commercial Feedback',
-			' Mentoring of Prize Winners',
-			'Visibility & Media Support',
-			'Post-Campaign Feedback & Strategic Recommendations'
+			'Brand Strategy & Development',
+			'Showroom Representation & Sales',
+			'Buyer Relations',
+			'Guest List Management'
 		],
-		country: 'MADRID',
+		country: 'SPAIN',
 		image: p2,
 		width: 400
 	},
@@ -50,17 +42,15 @@ const partnerships = [
 		id: 3,
 		name: 'RIYADH FASHION WEEK',
 		description:
-			'MP SHOWROOM led press, showroom, sales and talent management for Riyadh Fashion Week, connecting designers with buyers, media and global talent while amplifying RFW’s presence across the region and beyond.',
+			'For Riyadh Fashion Week 2024, we led showroom operations, sales and guest management across the six-day programme, connecting Saudi designers with international buyers, media and cultural talent.',
 		client: 'SAUDI FASHION COMMISSION',
 		services: [
-			'Guestlist Management',
-			'Logistics Management',
-			'Sales Management',
-			'PR Management',
-			'Talent Management',
+			'Showroom Representation & Sales',
+			'Buyer Relations',
+			'Guest List Management',
 			'Showroom Operations'
 		],
-		country: 'KSA',
+		country: 'SAUDI ARABIA',
 		image: p3,
 		width: 540
 	},
@@ -68,17 +58,29 @@ const partnerships = [
 		id: 4,
 		name: 'FASHION TRUST ARABIA PRIZE',
 		description:
-			'As a Fashion Trust Arabia Prize Partner, MP Showroom brings winning designers to Paris Fashion Week, connecting them with buyers, editors and industry leaders, alongside expert mentorship and advisory.',
+			'For four consecutive years, we have been Fashion Trust Arabia’s official showroom and prize partner, giving winning designers showroom representation during Paris Fashion Week and commercial advisory.',
 		client: 'FASHION TRUST ARABIA',
 		services: [
-			'Feedback on applicants and selection of winners',
-			'Mentoring of Prize Winners',
-			'Wholesale representation'
+			'Brand Strategy & Development',
+			'Showroom Representation & Sales',
+			'Wholesale Development & Market Expansion'
 		],
 		country: 'QATAR',
 		image: p4,
 		width: 540
 	},
+	{
+		id: 5,
+		name: 'The Jewelry Edit',
+		description:
+			'Every year, in partnership with Couture Las Vegas, we bring The MPshowroom Jewelry Edit to the show: a curated multi-brand space presenting exciting emerging jewelry brands from around the world to the show’s international buyers.',
+		client: 'THE COUTURE SHOW.',
+		country: 'VEGAS',
+		services: ['Showroom Representation & Sales', 'Brand Curation', 'Showroom Operation'],
+		image: p5
+	}
+
+	/*
 	{
 		id: 5,
 		name: 'PARIS FASHION WEEK',
@@ -97,6 +99,7 @@ const partnerships = [
 		image: p5,
 		width: 400
 	}
+		*/
 ];
 
 export default partnerships;

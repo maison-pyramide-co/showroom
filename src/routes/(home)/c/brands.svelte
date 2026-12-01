@@ -19,6 +19,7 @@
 			i.src = src;
 		});
 
+	/*
 	const swap = async () => {
 		const i = slot;
 		const el = imgEls[i];
@@ -34,6 +35,16 @@
 			// .to(el, { autoAlpha: 0, duration: 0., ease: 'power2.in' })
 			.add(() => (shown[i] = src));
 		// .to(el, { autoAlpha: 1, duration: 0.4, ease: 'power3.out' });
+	};
+		*/
+	const swap = async () => {
+		// pick the next 4 images, wrapping around the array
+		const batch = Array.from({ length: SLOTS }, (_, k) => images[(next + k) % images.length]);
+		next = (next + SLOTS) % images.length;
+
+		await Promise.all(batch.map(preload)); // no flash while they load
+
+		shown = batch; // all 4 change in the same frame
 	};
 
 	onMount(() => {
