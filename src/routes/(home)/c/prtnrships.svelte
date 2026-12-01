@@ -128,6 +128,7 @@
 		left: 56rem;
 		top: 50%;
 		transform: translateY(-50%);
+		height: 260rem;
 
 		@media (width < 770px) {
 			order: 3;
