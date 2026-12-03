@@ -1,0 +1,46 @@
+<script lang="ts"></script>
+
+<section id="s-intro">
+	<h2>PARIS SHOWROOM. GLOBAL REACH.</h2>
+	<p>
+		We represent and connect emerging and established designers in contemporary womenswear, jewelry
+		and accessories with the world’s leading retailers
+	</p>
+	<div>
+		<a href="/contact?type=buyer">BOOK A MARKET APPOINTMENT</a>
+		<a href="/contact?type=brand">REPRESENT YOUR BRAND</a>
+	</div>
+</section>
+
+<style lang="scss">
+	section {
+		padding-top: 160rem;
+		padding-inline: 100rem;
+	}
+	h2 {
+		font-size: 50rem;
+		text-align: center;
+		text-transform: uppercase;
+	}
+	p {
+		font-size: 32rem;
+		line-height: 1;
+		text-align: center;
+		margin-top: 48rem;
+		text-transform: uppercase;
+		@media (width < 770px) {
+			font-size: 24rem;
+		}
+	}
+	div {
+		margin-top: 80rem;
+		display: flex;
+		gap: 160rem;
+		justify-content: center;
+	}
+	a {
+		text-decoration: underline;
+		font-size: 15rem;
+		font-weight: 500;
+	}
+</style>

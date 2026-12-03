@@ -1,16 +1,21 @@
 <script lang="ts">
 	import { brands } from '$lib/data/brands'; // whatever you export from that file
-	import { onMount } from 'svelte';
+	import { onMount, tick } from 'svelte';
 	import { gsap } from 'gsap/dist/gsap';
 
-	const images = brands.map((b) => b.image).filter(Boolean);
+	const images = brands.map((b) => b.image).filter(Boolean) as string[];
 
 	const SLOTS = 4;
-	let shown = $state(images.slice(0, SLOTS));
-	let imgEls: HTMLImageElement[] = [];
+	const INTERVAL = 3000; // time between cycles (ms)
+	const STAGGER = 0.4; // delay between each slot (s)
+	const DURATION = 0.9; // each slot's transition (s)
 
-	let next = SLOTS; // index of the next image to bring in
-	let slot = 0; // which placeholder to replace
+	let current = $state(images.slice(0, SLOTS));
+	let incomingEls: HTMLImageElement[] = [];
+	let slotEls: HTMLDivElement[] = [];
+
+	let next = SLOTS;
+	let busy = false;
 
 	const preload = (src: string) =>
 		new Promise<void>((resolve) => {
@@ -19,24 +24,73 @@
 			i.src = src;
 		});
 
-	/*
 	const swap = async () => {
-		const i = slot;
-		const el = imgEls[i];
-		const src = images[next % images.length];
+		if (busy) return;
+		busy = true;
 
-		slot = (slot + 1) % SLOTS;
-		next++;
+		const batch = Array.from({ length: SLOTS }, (_, k) => images[(next + k) % images.length]);
+		next = (next + SLOTS) % images.length;
 
-		await preload(src); // no flash while the new image loads
+		await Promise.all(batch.map(preload));
 
-		gsap
-			.timeline()
-			// .to(el, { autoAlpha: 0, duration: 0., ease: 'power2.in' })
-			.add(() => (shown[i] = src));
-		// .to(el, { autoAlpha: 1, duration: 0.4, ease: 'power3.out' });
+		const tl = gsap.timeline({ onComplete: () => (busy = false) });
+
+		batch.forEach((src, i) => {
+			const nxt = incomingEls[i];
+			const cur = slotEls[i].querySelector<HTMLImageElement>('.cur')!;
+			const at = i * STAGGER;
+
+			tl.call(() => (nxt.src = src), [], at);
+
+			// new image wipes in from the bottom, settling from a slight zoom
+			tl.fromTo(
+				nxt,
+				{ clipPath: 'inset(100% 0% 0% 0%)', scale: 1.25 },
+				{
+					clipPath: 'inset(0% 0% 0% 0%)',
+					scale: 1,
+					duration: DURATION,
+					ease: 'power3.inOut',
+					onComplete: async () => {
+						current[i] = src; // promote to the current layer
+						await tick();
+						gsap.set(nxt, { clipPath: 'inset(100% 0% 0% 0%)' }); // reset the overlay
+						gsap.set(cur, { yPercent: 0 });
+					}
+				},
+				at
+			);
+
+			// old image drifts up slightly for a parallax feel
+			tl.to(cur, { yPercent: -12, duration: DURATION, ease: 'power3.inOut' }, at);
+		});
 	};
-		*/
+
+	onMount(() => {
+		gsap.set(incomingEls, { clipPath: 'inset(100% 0% 0% 0%)' });
+		const id = setInterval(swap, INTERVAL);
+		return () => {
+			clearInterval(id);
+			gsap.killTweensOf([...incomingEls]);
+		};
+	});
+
+	/*
+	const images = brands.map((b) => b.image).filter(Boolean);
+
+	const SLOTS = 4;
+	let shown = $state(images.slice(0, SLOTS));
+	let imgEls: HTMLImageElement[] = [];
+
+	let next = SLOTS; // index of the next image to bring in
+
+	const preload = (src: string) =>
+		new Promise<void>((resolve) => {
+			const i = new Image();
+			i.onload = i.onerror = () => resolve();
+			i.src = src;
+		});
+
 	const swap = async () => {
 		// pick the next 4 images, wrapping around the array
 		const batch = Array.from({ length: SLOTS }, (_, k) => images[(next + k) % images.length]);
@@ -51,19 +105,20 @@
 		const id = setInterval(swap, 2000);
 		return () => clearInterval(id);
 	});
+	*/
 </script>
 
 <section id="s-brands">
-	<p>
-		WE CONNECT EMERGING AND ESTABLISHED DESIGNERS IN CONTEMPORARY WOMENSWEAR AND JEWELRY WITH
-		LEADING RETAILERS WORLDWIDE THROUGH OUR GLOBAL SALES AND DISTRIBUTION NETWORK.
-	</p>
-
-	<!-- <h2 class="m-o">BRANDS</h2> -->
 	<div class="t">
-		{#each shown as src, i}
-			<img bind:this={imgEls[i]} {src} alt="" />
+		{#each current as src, i}
+			<div class="slot" bind:this={slotEls[i]}>
+				<img class="cur" {src} alt="" />
+				<img class="nxt" bind:this={incomingEls[i]} alt="" />
+			</div>
 		{/each}
+		<!-- {#each shown as src, i}
+			<img bind:this={imgEls[i]} {src} alt="" />
+		{/each} -->
 	</div>
 	<div class="b">
 		<h2 class="d-o">BRANDS</h2>
@@ -81,10 +136,8 @@
 	.t {
 		display: grid;
 		grid-template-columns: repeat(4, 1fr);
-		margin-top: 160rem;
 		@media (width < 770px) {
 			grid-template-columns: 1fr 1fr;
-			margin-top: 48rem;
 		}
 	}
 	.b {
@@ -105,19 +158,28 @@
 			text-align: center;
 		}
 	}
-	p {
-		font-size: 50rem;
-		line-height: 1;
-		text-align: center;
-		@media (width < 770px) {
-			font-size: 24rem;
-		}
-	}
 	a {
 		font-size: 14rem;
 		padding: 4rem 24rem;
 		background-color: black;
 		color: white;
 		/* border-radius: 99rem; */
+	}
+	.slot {
+		position: relative;
+		overflow: hidden;
+		aspect-ratio: 3 / 4; /* adjust to taste */
+	}
+
+	.slot img {
+		position: absolute;
+		inset: 0;
+		width: 100%;
+		height: 100%;
+		object-fit: cover;
+	}
+
+	.nxt {
+		will-change: clip-path, transform;
 	}
 </style>

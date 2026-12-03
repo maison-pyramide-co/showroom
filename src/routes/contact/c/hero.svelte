@@ -1,6 +1,7 @@
 <script lang="ts">
 	import LogoB from '$lib/assets/icons/logo-b.svelte';
 	import banI from '$lib/assets/images/contact/ban.png';
+
 </script>
 
 <section>

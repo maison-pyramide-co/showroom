@@ -1,88 +1,38 @@
 <script lang="ts">
 	import services from '$lib/data/services';
-	// import Service from './service.svelte';
-	// let activeService = $state(null);
-
-	// const toggleActiveService = (i: any) => {
-	// 	activeService = activeService === i ? null : i;
-	// };
+	import Service from './service.svelte';
+	import banI from '$lib/assets/images/services/ban2.png';
 </script>
 
 <section id="s-services">
-	<h2 data-ga="tr">SERVICES</h2>
-	<ul>
-		{#each services as service, i}
-			<li class="service">
-				<div>
-					<h3>{service.name}</h3>
-					<p>{service.description}</p>
-					<ul>
-						{#each service.services as srv}
-							<li>{srv}</li>
-						{/each}
-					</ul>
-				</div>
-				<figure>
-					<img src={service.image} alt="" />
-				</figure>
-
-				<!-- <Service {service} open={activeService == i} toggle={() => toggleActiveService(i)} /> -->
-			</li>
-		{/each}
-	</ul>
+	<Service service={services[0]} />
+	<figure>
+		<img src={banI} alt="Services" />
+		<figcaption>
+			PARTNERING WITH INSTITUTIONS TO DEVELOP TALENT, BUILD PLATFORMS AND SHAPE FASHION MARKETS
+		</figcaption>
+	</figure>
+	<Service service={services[1]} />
 </section>
 
 <style>
 	section {
-		padding-top: 64rem;
+		padding-top: 120rem;
 		@media (width < 770px) {
 			padding-top: 48rem;
 		}
 	}
-	h2 {
-		font-size: 20rem;
-		font-weight: 500;
-		text-align: center;
+	figure {
+		margin-block: 140rem;
+		position: relative;
 	}
-	section > ul {
-		margin-top: 96rem;
-		/* max-width: 1050rem; */
-		/* margin-inline: auto; */
-		padding-inline: 60rem;
-		@media (width < 770px) {
-			margin-top: 40rem;
-			padding-inline: var(--p-i);
-		}
-	}
-	section > ul > li {
-		display: flex;
-		justify-content: space-between;
-		&:not(:first-child) {
-			margin-top: 40rem;
-		}
-	}
-	.service > div {
-		max-width: 750rem;
-	}
-	.service h3 {
-		font-size: 30rem;
-		line-height: 1;
-		font-weight: 600;
-		text-transform: uppercase;
-	}
-	.service p {
-		margin-top: 24rem;
-		font-size: 20rem;
-		line-height: 120%;
-	}
-	.service ul {
-		margin-top: 40rem;
-		margin-left: 24rem;
-	}
-	.service figure {
-		flex-shrink: 0;
-		width: 510rem;
-		aspect-ratio: 4/3;
-		overflow: hidden;
+	figcaption {
+		position: absolute;
+		left: 32rem;
+		bottom: 100rem;
+		color: white;
+		font-size: 58rem;
+		line-height: 80%;
+		max-width: 1050rem;
 	}
 </style>

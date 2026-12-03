@@ -1,4 +1,5 @@
 import srvc1 from '$lib/assets/images/services/srvc1.png';
+import srvc2 from '$lib/assets/images/services/srvc2.png';
 
 /*
 const services = [
@@ -101,7 +102,7 @@ const services = [
 	},
 	{
 		name: 'Platforms & Institutional Programmes',
-		image: srvc1,
+		image: srvc2,
 		description:
 			'We partner with governments, foundations, and industry bodies to design, manage, and deliver fashion programmes that shape markets, develop talent, and build platforms with lasting impact. From national brand development programmes to international fashion week activations, we operate at the intersection of fashion, culture, and institutional strategy.',
 		services: [

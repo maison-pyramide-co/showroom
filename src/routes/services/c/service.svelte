@@ -1,99 +1,61 @@
 <script lang="ts">
-	const { service, open, toggle } = $props();
-	let contentEl: any;
-	let contentHeight = $derived(open ? contentEl.offsetHeight : 0);
+	const { service } = $props();
 </script>
 
-<div class="acc" class:active={open}>
-	<div class="acc_h">
-		<span>//0{service.id}</span>
-		{service.name}
-
-		<button type="button" onclick={toggle}>
-			{open ? 'READ LESS' : 'READ MORE'}
-		</button>
+<div class="srvc">
+	<div class="t">
+		<h2>{service.name}</h2>
+		<p>{service.description}</p>
 	</div>
+	<figure>
+		<img src={service.image} alt={service.name} />
+	</figure>
 
-	<div class="acc_b_" style="height: {contentHeight + 'px'}; ">
-		<div class="acc_b" bind:this={contentEl}>
-			<figure>
-				<img src={service.image} alt="" />
-			</figure>
-			<p>{service.description}</p>
-		</div>
-	</div>
+	<p class="services">
+		{#each service.services as srvc, i}
+			<span class="service">{srvc}</span>
+			{#if i < service.services.length - 1}<span class="sep"> // </span>{/if}
+		{/each}
+	</p>
 </div>
 
 <style>
-	.acc {
-		padding-block: 12rem;
+	.srvc {
+		padding-inline: 80rem;
 	}
-
-	.acc_h {
-		padding-left: 160rem;
-		position: relative;
+	.t {
 		display: flex;
-		justify-content: space-between;
-		align-items: flex-start;
-		font-size: 20rem;
-		font-weight: 450;
+		gap: 50rem;
+	}
+	h2 {
+		flex-shrink: 0;
+		width: 450rem;
 		text-transform: uppercase;
-		@media (width < 770px) {
-			padding-left: 50rem;
-			font-size: 12rem;
-			gap: 24rem;
-		}
-	}
-	.acc_h span {
-		font-weight: 500;
-		position: absolute;
-		left: 0;
-		@media (width < 770px) {
-			font-size: 10rem;
-		}
-	}
-	button {
-		justify-self: flex-end;
-		font-size: 14rem;
-		border-bottom: 1px solid black;
-		flex-shrink: 0;
-
-		@media (width < 770px) {
-			font-size: 10rem;
-		}
-	}
-	.acc_b_ {
-		height: 0;
-		overflow: hidden;
-		transition: height 0.2s ease-out;
-	}
-	.acc_b {
-		padding-block: 56rem 40rem;
-		padding-left: 160rem;
-		display: flex;
-		gap: 40rem;
-		align-items: flex-end;
-		@media (width < 770px) {
-			padding-left: 50rem;
-			padding-block: 24rem 40rem;
-			flex-direction: column;
-			gap: 16rem;
-		}
-	}
-	.acc_b figure {
-		flex-shrink: 0;
-		width: 530rem;
-		@media (width < 770px) {
-			width: 100%;
-		}
-	}
-	.acc_b p {
-		font-size: 15rem;
+		font-size: 40rem;
 		line-height: 1;
-		font-weight: 450;
-		/* text-transform: uppercase; */
-		@media (width < 770px) {
-			font-size: 12rem;
-		}
+	}
+	.t p {
+		font-size: 20rem;
+		line-height: 1.2;
+	}
+	figure {
+		margin-block: 56rem;
+		margin-inline: auto;
+		width: 500rem;
+		aspect-ratio: 4/3;
+	}
+
+	.services {
+		max-width: 758px;
+		margin-inline: auto;
+		text-align: center;
+		font-size: 20rem;
+		line-height: 1.2;
+		text-wrap: balance; /* optional: evens out line lengths */
+	}
+
+	.sep {
+		margin-right: 4rem;
+		white-space: pre-wrap; /* keeps the spaces around // */
 	}
 </style>

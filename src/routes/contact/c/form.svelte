@@ -1,6 +1,17 @@
-<script>
+<script lang="ts">
 	import im1 from '$lib/assets/images/contact/form1.png';
 	import im2 from '$lib/assets/images/contact/form2.png';
+	import { page } from '$app/state';
+
+	const titles = {
+		buyer: 'Book an appointment',
+		brand: 'Represent your brand'
+	} as const;
+
+	type ContactType = keyof typeof titles;
+
+	const type = $derived(page.url.searchParams.get('type') as ContactType | null);
+	const title = $derived(type && type in titles ? titles[type] : 'SEND US A MESSAGE');
 </script>
 
 <section>
@@ -13,7 +24,7 @@
 		</figure>
 	</div>
 	<div class="r">
-		<h2>SEND US A MESSAGE</h2>
+		<h2>{title}</h2>
 		<form action="">
 			<input type="text" placeholder="Subject" />
 			<input type="text" placeholder="Name" />
@@ -58,6 +69,7 @@
 	h2 {
 		font-size: 30rem;
 		font-weight: 400rem;
+		text-transform: uppercase;
 		@media (width < 770px) {
 			font-size: 25rem;
 		}
