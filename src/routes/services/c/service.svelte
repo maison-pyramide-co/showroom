@@ -22,10 +22,17 @@
 <style>
 	.srvc {
 		padding-inline: 80rem;
+		@media (width < 770px) {
+			padding-inline: var(--p-i);
+		}
 	}
 	.t {
 		display: flex;
 		gap: 50rem;
+		@media (width < 770px) {
+			flex-direction: column;
+			gap: 24rem;
+		}
 	}
 	h2 {
 		flex-shrink: 0;
@@ -33,16 +40,27 @@
 		text-transform: uppercase;
 		font-size: 40rem;
 		line-height: 1;
+		@media (width < 770px) {
+			width: unset;
+			font-size: 24rem;
+		}
 	}
 	.t p {
 		font-size: 20rem;
 		line-height: 1.2;
+		@media (width < 770px) {
+			font-size: 16rem;
+		}
 	}
 	figure {
 		margin-block: 56rem;
 		margin-inline: auto;
 		width: 500rem;
 		aspect-ratio: 4/3;
+		@media (width < 770px) {
+			width: unset;
+			margin-block: 40rem;
+		}
 	}
 
 	.services {
@@ -52,6 +70,9 @@
 		font-size: 20rem;
 		line-height: 1.2;
 		text-wrap: balance; /* optional: evens out line lengths */
+		@media (width < 770px) {
+			font-size: 16rem;
+		}
 	}
 
 	.sep {

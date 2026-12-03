@@ -25,6 +25,9 @@
 	figure {
 		margin-block: 140rem;
 		position: relative;
+		@media (width < 770px) {
+			margin-block: 56rem;
+		}
 	}
 	figcaption {
 		position: absolute;
@@ -34,5 +37,11 @@
 		font-size: 58rem;
 		line-height: 80%;
 		max-width: 1050rem;
+		@media (width < 770px) {
+			font-size: 20rem;
+			line-height: 90%;
+			left: 16rem;
+			bottom: 24rem;
+		}
 	}
 </style>

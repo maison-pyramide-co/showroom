@@ -16,20 +16,28 @@
 	section {
 		padding-top: 160rem;
 		padding-inline: 100rem;
+		@media (width < 770px) {
+			padding-top: 80rem;
+			padding-inline: var(--p-i);
+		}
 	}
 	h2 {
 		font-size: 50rem;
 		text-align: center;
 		text-transform: uppercase;
+		@media (width < 770px) {
+			font-size: 20rem;
+		}
 	}
 	p {
+		margin-top: 48rem;
 		font-size: 32rem;
 		line-height: 1;
 		text-align: center;
-		margin-top: 48rem;
 		text-transform: uppercase;
 		@media (width < 770px) {
-			font-size: 24rem;
+			margin-top: 24rem;
+			font-size: 16rem;
 		}
 	}
 	div {
@@ -37,10 +45,19 @@
 		display: flex;
 		gap: 160rem;
 		justify-content: center;
+		@media (width < 770px) {
+			margin-top: 40rem;
+			flex-direction: column;
+			align-items: center;
+			gap: 24rem;
+		}
 	}
 	a {
 		text-decoration: underline;
 		font-size: 15rem;
 		font-weight: 500;
+		@media (width < 770px) {
+			font-size: 12rem;
+		}
 	}
 </style>
