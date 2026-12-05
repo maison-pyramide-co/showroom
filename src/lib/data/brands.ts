@@ -1,4 +1,4 @@
-import arrita from '$lib/assets/images/brands/arrita.jpg';
+// import arrita from '$lib/assets/images/brands/arrita.jpg';
 import baro from '$lib/assets/images/brands/baro.jpg';
 import burc from '$lib/assets/images/brands/burc.jpg';
 import celia from '$lib/assets/images/brands/celia.jpg';
@@ -6,18 +6,18 @@ import celia from '$lib/assets/images/brands/celia.jpg';
 import eera from '$lib/assets/images/brands/eera.jpg';
 import esber from '$lib/assets/images/brands/esber.png';
 import ilio from '$lib/assets/images/brands/ilio.jpg';
-import laquan from '$lib/assets/images/brands/laquan.jpg';
+// import laquan from '$lib/assets/images/brands/laquan.jpg';
 import lehona from '$lib/assets/images/brands/lehona.jpg';
 import levuma from '$lib/assets/images/brands/levuma.jpg';
 import mantu from '$lib/assets/images/brands/mantu.jpg';
-import menghi from '$lib/assets/images/brands/menghi.jpg';
+// import menghi from '$lib/assets/images/brands/menghi.jpg';
 import morphine from '$lib/assets/images/brands/morphine.jpg';
 import nawbar from '$lib/assets/images/brands/nawbar.jpg';
 import okhtein from '$lib/assets/images/brands/okhtein.jpg';
 import paris from '$lib/assets/images/brands/paris.jpg';
 import pedro from '$lib/assets/images/brands/pedro.jpg';
 import roksanda from '$lib/assets/images/brands/roksanda.jpg';
-import rosantica from '$lib/assets/images/brands/rosantica.jpg';
+// import rosantica from '$lib/assets/images/brands/rosantica.jpg';
 import salamoon from '$lib/assets/images/brands/salamoon.jpg';
 import sev from '$lib/assets/images/brands/sev.jpg';
 import vivetta from '$lib/assets/images/brands/vivetta.jpg';
@@ -33,15 +33,15 @@ export type Brand = {
 };
 
 const raw: Brand[] = [
-	{
-		id: 1,
-		name: 'Menghi',
-		category: ['ftw/acc'],
-		joorLink: '',
-		image: menghi,
-		description:
-			'Menghi elevates plastic footwear into a luxury product through Made in Italy craftsmanship, innovation and over 40 years of technical expertise. Its collection explores new shapes, materials and production processes across footwear, bags and accessories, with a focus on customization and more sustainable, certified materials.'
-	},
+	// {
+	// 	id: 1,
+	// 	name: 'Menghi',
+	// 	category: ['ftw/acc'],
+	// 	joorLink: '',
+	// 	image: menghi,
+	// 	description:
+	// 		'Menghi elevates plastic footwear into a luxury product through Made in Italy craftsmanship, innovation and over 40 years of technical expertise. Its collection explores new shapes, materials and production processes across footwear, bags and accessories, with a focus on customization and more sustainable, certified materials.'
+	// },
 
 	{
 		id: 2,
@@ -90,11 +90,11 @@ const raw: Brand[] = [
 	},
 	{
 		id: 7,
-		name: 'Eera',
+		name: 'EÉRA',
 		image: eera,
 		category: ['jwl'],
 		description:
-			'Crafted in Italy from precious materials, the pieces stand out through bold color, polished finishes, and a distinctive contemporary attitude that feels both refined and expressive. Designed to be worn daily and styled freely, EERA delivers jewelry that is minimal in form yet statement making in presence.'
+			'Founded in Milan by Chiara Capitani and Romy Blanga, EÉRA redefines fine jewellery through bold, architectural designs inspired by industrial forms. Combining traditional Italian craftsmanship with a contemporary fashion sensibility, the house creates modern heirlooms in precious metals and natural stones, blending refined luxury with an unconventional, playful spirit.'
 	},
 	{
 		id: 8,
@@ -139,7 +139,7 @@ const raw: Brand[] = [
 		category: ['ftw/acc'],
 		joorLink: '',
 		description:
-			'Ilio Smeraldo is a Florence and Tuscany-made brand built around local artisan craftsmanship, using Italian leather and locally sourced materials. With a collaborative, creator-led identity, the brand blends heritage techniques with a modern, insider fashion point of view.'
+			'Made in Tuscany, Ilio Smeraldo reimagines the traditional Venetian furlana through a playful, contemporary lens. Combining Italian artisanal craftsmanship with unexpected colours, textures and distinctive details, the brand creates eclectic footwear that celebrates individuality, self-expression and effortless style, bringing a fresh perspective to Italian shoemaking heritage.'
 	},
 	// {
 	// 	id: 14,
@@ -193,7 +193,7 @@ const raw: Brand[] = [
 		category: ['jwl'],
 		joorLink: '',
 		description:
-			'LeHona is a jewelry brand built around the concept of “Jewellbeing,” connecting personal expression with a sense of identity and well-being. Its pieces are conceived as meaningful objects to wear and interact with, designed to reflect individual values and serve as reminders of authenticity and self-expression.'
+			'Made in Spain, LeHona redefines fine jewellery through its philosophy of “Jewellbeing”, celebrating individuality, self-expression and inner strength. Inspired by the spirit of the lioness, each creation is designed as a meaningful reminder to embrace authenticity, live in the present and celebrate the beauty of being true to oneself.'
 	},
 	{
 		id: 20,
@@ -227,7 +227,7 @@ const raw: Brand[] = [
 		id: 24,
 		name: 'Yasmin Mansour',
 		image: yasmin,
-		category: ['ftw/acc'],
+		category: ['rtw'],
 		joorLink: '',
 		description:
 			'Rooted in Qatar, Yasmin Mansour is a prêt-à-couture house exploring a more purposeful approach to luxury fashion. Reimagined in 2020 around the creative potential of discarded materials, the brand combines high-end design with a focus on transformation, responsible creation and pushing the possibilities of sustainable fashion.'

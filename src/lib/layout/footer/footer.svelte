@@ -10,14 +10,17 @@
 			<a href="/privacy">Privacy Policy</a>
 			<a href="/terms">Terms and Conditions</a>
 		</nav>
-		<a class="d-o btn" href="mailto:showroom@maisonpyramide.com">BOOK AN APPOINTMENT</a>
+
+		<a class="d-o btn" href="/contact?type=buyer">BOOK A MARKET APPOINTMENT</a>
+		<a class="d-o btn" href="/contact?type=brand">REPRESENT YOUR BRAND</a>
 	</div>
 
 	<div class="logo">
 		<LogoB />
 	</div>
 
-	<a class="m-o btn" href="mailto:showroom@maisonpyramide.com">BOOK AN APPOINTMENT</a>
+	<a class="m-o btn" href="/contact?type=buyer">BOOK A MARKET APPOINTMENT</a>
+	<a class="m-o btn" href="/contact?type=brand">REPRESENT YOUR BRAND</a>
 
 	<div class="b">
 		<a class="l" href="https://www.maisonpyramidegroup.com/" target="_blank">
@@ -44,9 +47,11 @@
 
 	.t {
 		display: flex;
+		gap: 24rem;
 		@media (width < 770px) {
 			order: 3;
 			flex-direction: column;
+			gap: unset;
 		}
 	}
 
@@ -72,6 +77,11 @@
 		@media (width < 770px) {
 			margin-top: 40rem;
 			align-self: center;
+			width: 270rem;
+			text-align: center;
+			&:last-of-type {
+				margin-top: 16rem;
+			}
 		}
 	}
 

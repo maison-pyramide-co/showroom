@@ -74,7 +74,7 @@ const partnerships = [
 		name: 'THE JEWELRY EDIT',
 		description:
 			'Every year, in partnership with Couture Las Vegas, we bring The MPshowroom Jewelry Edit to the show: a curated multi-brand space presenting exciting emerging jewelry brands from around the world to the show’s international buyers.',
-		client: 'THE COUTURE SHOW.',
+		client: 'THE COUTURE SHOW',
 		country: 'VEGAS',
 		services: ['Showroom Representation & Sales', 'Brand Curation', 'Showroom Operation'],
 		image: p5

@@ -45,9 +45,9 @@
 				{#each partnerships[index].services as srv, i}
 					<li>
 						{srv}
-						{#if i < partnerships[index].services.length - 1}
+						<!-- {#if i < partnerships[index].services.length - 1}
 							<span>//</span>
-						{/if}
+						{/if} -->
 					</li>
 				{/each}
 			</ul>
@@ -154,7 +154,8 @@
 	}
 	li {
 		font-size: 15rem;
-		line-height: 1;
+		/* line-height: 1; */
+		line-height: 1.3;
 		@media (width < 770px) {
 			font-size: 12rem;
 		}
