@@ -74,38 +74,6 @@
 			gsap.killTweensOf([...incomingEls]);
 		};
 	});
-
-	/*
-	const images = brands.map((b) => b.image).filter(Boolean);
-
-	const SLOTS = 4;
-	let shown = $state(images.slice(0, SLOTS));
-	let imgEls: HTMLImageElement[] = [];
-
-	let next = SLOTS; // index of the next image to bring in
-
-	const preload = (src: string) =>
-		new Promise<void>((resolve) => {
-			const i = new Image();
-			i.onload = i.onerror = () => resolve();
-			i.src = src;
-		});
-
-	const swap = async () => {
-		// pick the next 4 images, wrapping around the array
-		const batch = Array.from({ length: SLOTS }, (_, k) => images[(next + k) % images.length]);
-		next = (next + SLOTS) % images.length;
-
-		await Promise.all(batch.map(preload)); // no flash while they load
-
-		shown = batch; // all 4 change in the same frame
-	};
-
-	onMount(() => {
-		const id = setInterval(swap, 2000);
-		return () => clearInterval(id);
-	});
-	*/
 </script>
 
 <section id="s-brands">
@@ -116,9 +84,6 @@
 				<img class="nxt" bind:this={incomingEls[i]} alt="" />
 			</div>
 		{/each}
-		<!-- {#each shown as src, i}
-			<img bind:this={imgEls[i]} {src} alt="" />
-		{/each} -->
 	</div>
 	<div class="b">
 		<h2 class="d-o">BRANDS</h2>
@@ -161,8 +126,14 @@
 	a {
 		font-size: 14rem;
 		padding: 4rem 24rem;
-		background-color: black;
-		color: white;
+		border-radius: 99rem;
+		border: 1px solid black;
+		&:hover {
+			background-color: black;
+			color: white;
+		}
+		/* background-color: black; */
+		/* color: white; */
 		/* border-radius: 99rem; */
 	}
 	.slot {

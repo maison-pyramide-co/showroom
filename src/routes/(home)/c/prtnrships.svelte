@@ -136,6 +136,7 @@
 			width: unset;
 			transform: unset;
 			margin-top: 32rem;
+			height: unset;
 		}
 	}
 	.services h3 {
@@ -173,8 +174,6 @@
 		}
 	}
 	figure {
-		/* width: 690rem; */
-		/* aspect-ratio: 4/3; */
 		aspect-ratio: 4/5;
 		width: 500rem;
 		@media (width < 770px) {

@@ -13,8 +13,9 @@
 
 	<p class="services">
 		{#each service.services as srvc, i}
-			<span class="service">{srvc}</span>
-			{#if i < service.services.length - 1}<span class="sep"> // </span>{/if}
+			<span class="m-o">//</span>
+			<span class="service">{srvc}</span> <br />
+			<!-- {#if i < service.services.length - 1}<span class="sep"> // </span>{/if} -->
 		{/each}
 	</p>
 </div>
@@ -72,6 +73,8 @@
 		text-wrap: balance; /* optional: evens out line lengths */
 		@media (width < 770px) {
 			font-size: 16rem;
+			text-align: left;
+			line-height: 1.4;
 		}
 	}
 

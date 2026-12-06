@@ -45,6 +45,7 @@
 		@media (width < 770px) {
 			margin-top: 160rem;
 			padding-right: 0;
+			padding-top: 0;
 			flex-direction: column-reverse;
 		}
 	}

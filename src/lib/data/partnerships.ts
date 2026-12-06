@@ -3,6 +3,7 @@ import p2 from '$lib/assets/images/partnerships/p2.webp';
 import p3 from '$lib/assets/images/partnerships/p3.webp';
 import p4 from '$lib/assets/images/partnerships/p4.webp';
 import p5 from '$lib/assets/images/partnerships/p5.webp';
+import p6 from '$lib/assets/images/partnerships/p6.png';
 
 const partnerships = [
 	{
@@ -73,11 +74,11 @@ const partnerships = [
 		id: 5,
 		name: 'THE JEWELRY EDIT',
 		description:
-			'Every year, in partnership with Couture Las Vegas, we bring The MPshowroom Jewelry Edit to the show: a curated multi-brand space presenting exciting emerging jewelry brands from around the world to the show’s international buyers.',
+			'Every year, in partnership with Couture Las Vegas, we bring The MP Showroom Jewelry Edit to the show: a curated multi-brand space presenting exciting emerging jewelry brands from around the world to the show’s international buyers.',
 		client: 'THE COUTURE SHOW',
-		country: 'VEGAS',
+		country: 'LAS VEGAS',
 		services: ['Showroom Representation & Sales', 'Brand Curation', 'Showroom Operation'],
-		image: p5
+		image: p6
 	}
 
 	/*
