@@ -5,14 +5,14 @@
 </script>
 
 <section id="s-services">
-	<Service service={services[0]} />
+	<Service service={services[0]} id='1' />
 	<figure>
 		<img src={banI} alt="Services" />
 		<figcaption>
 			PARTNERING WITH INSTITUTIONS TO DEVELOP TALENT, BUILD PLATFORMS AND SHAPE FASHION MARKETS
 		</figcaption>
 	</figure>
-	<Service service={services[1]} />
+	<Service service={services[1]} id='2' />
 </section>
 
 <style>
