@@ -1,6 +1,6 @@
 <script lang="ts">
 	import Logo from '$lib/assets/icons/logo-w.svelte';
-	import banI from '$lib/assets/images/home/ban2.webp';
+	import banI from '$lib/assets/images/home/ban.webp';
 	import banMI from '$lib/assets/images/home/ban-m.webp';
 </script>
 
