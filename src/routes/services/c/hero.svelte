@@ -13,9 +13,13 @@
 	<a href="/" class="logo">
 		<LogoW />
 	</a>
-	<div class="txt2">
-		HELPING BRANDS ENTER NEW <br class="d-o" /> MARKETS, BUILD DISTRIBUTION AND
-		<br class="d-o" /> GROW WHOLESALE SUSTAINABLY
+	<div class="txt2 m-o">
+		HELPING BRANDS ENTER NEW MARKETS, BUILD DISTRIBUTION AND GROW WHOLESALE SUSTAINABLY
+	</div>
+	<div class="txt2 d-o">
+		HELPING BRANDS ENTER NEW<br />
+		MARKETS, BUILD DISTRIBUTION AND<br />
+		GROW WHOLESALE SUSTAINABLY
 	</div>
 </section>
 
@@ -56,8 +60,10 @@
 		/* margin-left: auto; */
 		line-height: 85%;
 		@media (width < 770px) {
-			font-size: 25rem;
+			font-size: 20rem;
+			line-height: 1;
 			margin-top: 180rem;
+			padding-right: 20rem;
 		}
 	}
 </style>

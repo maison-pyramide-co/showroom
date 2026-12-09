@@ -12,13 +12,17 @@
 		<img src={service.image} alt={service.name} />
 	</figure>
 
-	<p class="services">
+	<p class="services d-o">
 		{#each service.services as srvc, i}
-			<!-- <span class="m-o">//</span> -->
 			<span class="service">{srvc}</span>
 			{#if i < service.services.length - 1}<span class="sep"> // </span>{/if}
 		{/each}
 	</p>
+	<ul class="m-o">
+		{#each service.services as srvc, i}
+			<li class="service">{srvc}</li>
+		{/each}
+	</ul>
 </div>
 
 <style>
@@ -91,6 +95,14 @@
 			text-align: left;
 			line-height: 1.4;
 		}
+	}
+	ul {
+		display: flex;
+		flex-direction: column;
+		gap: 8rem;
+	}
+	ul li {
+		font-size: 16rem;
 	}
 
 	.sep {

@@ -87,6 +87,10 @@
 		width: 100%;
 		color: black;
 		font-size: 20rem;
+		@media (width < 770px) {
+			font-size: 16rem;
+			padding-bottom: 10rem;
+		}
 	}
 	input::placeholder {
 		color: black;
@@ -101,6 +105,9 @@
 		margin-top: 40rem;
 		@media (width < 770px) {
 			align-self: flex-start;
+			font-size: 14rem;
+			margin-top: 24rem;
+			padding-block: 8rem;
 		}
 	}
 </style>

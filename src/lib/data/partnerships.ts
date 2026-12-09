@@ -3,7 +3,6 @@ import p2 from '$lib/assets/images/partnerships/p2.webp';
 import p3 from '$lib/assets/images/partnerships/p3.webp';
 import p4 from '$lib/assets/images/partnerships/p4.webp';
 import p5 from '$lib/assets/images/partnerships/p5.webp';
-import p6 from '$lib/assets/images/partnerships/p6.png';
 
 const partnerships = [
 	{
@@ -78,29 +77,8 @@ const partnerships = [
 		client: 'THE COUTURE SHOW',
 		country: 'LAS VEGAS',
 		services: ['Showroom Representation & Sales', 'Brand Curation', 'Showroom Operation'],
-		image: p6
+		image: p5
 	}
-
-	/*
-	{
-		id: 5,
-		name: 'PARIS FASHION WEEK',
-		description:
-			'Maison Pyramide led press, showroom, sales and talent management for Riyadh Fashion Week, connecting designers with buyers, media and global talent while amplifying RFW’s presence across the region and beyond.',
-		client: 'SAUDI FASHION COMMISSION',
-		services: [
-			'Brand Selection and Preparation ',
-			'Operations Management',
-			'Production Management',
-			'Vendor Management',
-			'Sales Management',
-			'PR Management'
-		],
-		country: 'PARIS',
-		image: p5,
-		width: 400
-	}
-		*/
 ];
 
 export default partnerships;
