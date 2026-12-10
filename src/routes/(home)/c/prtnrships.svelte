@@ -168,14 +168,14 @@
 	}
 	.swiper {
 		/* width: 690rem; */
-		width: 500rem;
+		width: 400rem;
 		@media (width < 770px) {
 			width: 100%;
 		}
 	}
 	figure {
 		aspect-ratio: 4/5;
-		width: 500rem;
+		width: 400rem;
 		@media (width < 770px) {
 			width: 100%;
 		}

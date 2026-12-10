@@ -20,7 +20,7 @@
 	</p>
 	<ul class="m-o">
 		{#each service.services as srvc, i}
-			<li class="service">{srvc}</li>
+			<li class="service">{i + 1}// {srvc}</li>
 		{/each}
 	</ul>
 </div>
@@ -103,6 +103,9 @@
 	}
 	ul li {
 		font-size: 16rem;
+		@media (width < 770px) {
+			font-size: 14rem;
+		}
 	}
 
 	.sep {
