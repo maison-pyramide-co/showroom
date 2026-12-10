@@ -20,7 +20,7 @@
 	</p>
 	<ul class="m-o">
 		{#each service.services as srvc, i}
-			<li class="service">{i + 1}// {srvc}</li>
+			<li class="service">0{i + 1}// {srvc}</li>
 		{/each}
 	</ul>
 </div>
@@ -105,6 +105,7 @@
 		font-size: 16rem;
 		@media (width < 770px) {
 			font-size: 14rem;
+			text-transform: capitalize;
 		}
 	}
 
