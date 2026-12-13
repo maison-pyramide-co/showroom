@@ -26,7 +26,7 @@
 		<a class="l" href="https://www.maisonpyramidegroup.com/" target="_blank">
 			<MpgLogoB />
 		</a>
-		<p>45 , AVENUE MARCEAU PARIS, FRANCE 75116</p>
+		<p>29 AVENUE HOCHE, PARIS 75008, FRANCE</p>
 		<div class="r">
 			<a href="https://www.instagram.com/maisonpyramideshowroom/" target="_blank">INSTAGRAM</a>
 			<a href="mailto:showroom@maisonpyramide.com" target="_blank">SHOWROOM@MAISONPYRAMIDE.COM</a>
@@ -83,6 +83,10 @@
 				margin-top: 16rem;
 			}
 		}
+	}
+	.btn:hover {
+		background-color: black;
+		color: white;
 	}
 
 	.logo {

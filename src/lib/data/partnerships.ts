@@ -16,8 +16,8 @@ const partnerships = [
 			'Programming & Mentorship',
 			'Brand Strategy & Development',
 			'Wholesale Development & Market Expansion',
-			'Retail Activations',
-			'Public Relations'
+			'International showcases & market activations',
+			'Global industry engagement & access'
 		],
 		image: p1,
 		width: 420
@@ -32,7 +32,8 @@ const partnerships = [
 			'Brand Strategy & Development',
 			'Showroom Representation & Sales',
 			'Buyer Relations',
-			'Guest List Management'
+			'Guest List Management',
+			'Jury, selection & awards programme support'
 		],
 		country: 'SPAIN',
 		image: p2,

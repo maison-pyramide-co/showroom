@@ -53,11 +53,16 @@
 		}
 	}
 	a {
-		text-decoration: underline;
-		font-size: 15rem;
-		font-weight: 500;
+		font-size: 14rem;
+		padding: 4rem 24rem;
+		border-radius: 99rem;
+		border: 1px solid black;
 		@media (width < 770px) {
 			font-size: 12rem;
 		}
+	}
+	a:hover {
+		background-color: black;
+		color: white;
 	}
 </style>

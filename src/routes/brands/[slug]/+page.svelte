@@ -120,6 +120,10 @@
 			align-self: center;
 		}
 	}
+	.btn:hover {
+		background-color: black;
+		color: white;
+	}
 	h3 {
 		margin-top: 120rem;
 		text-transform: uppercase;
@@ -130,7 +134,7 @@
 		}
 	}
 	ul {
-		margin-top: 64rem;
+		margin-top: 40rem;
 		display: flex;
 		width: 700rem;
 		margin-inline: auto;

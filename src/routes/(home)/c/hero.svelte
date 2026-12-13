@@ -21,12 +21,12 @@
 	</div>
 
 	<div class="location">
-		45 , AVENUE MARCEAU <br />
-		PARIS, FRANCE 75116
+		29 , AVENUE HOCHE<br />
+		PARIS 75008, FRANCE
 	</div>
 
 	<div class="season">
-		<div>PREFW</div>
+		<div>PRE-AW</div>
 		<div>27</div>
 	</div>
 </section>
