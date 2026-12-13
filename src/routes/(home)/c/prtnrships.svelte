@@ -109,8 +109,14 @@
 		}
 	}
 	a {
-		padding-bottom: 2rem;
-		border-bottom: 1px solid black;
+		font-size: 14rem;
+		padding: 4rem 24rem;
+		border-radius: 99rem;
+		border: 1px solid black;
+		&:hover {
+			background-color: black;
+			color: white;
+		}
 	}
 	.swiper_ {
 		margin-top: 56rem;
