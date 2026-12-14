@@ -81,12 +81,11 @@
 	.season {
 		margin-top: auto;
 		display: flex;
-		/* justify-content: space-between; */
 		gap: 16rem;
 		font-size: 112rem;
 		@media (width < 770px) {
 			margin-top: 32rem;
-			font-size: 80rem;
+			font-size: 65rem;
 		}
 	}
 </style>

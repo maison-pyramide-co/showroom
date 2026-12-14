@@ -125,7 +125,7 @@
 		color: white;
 	}
 	h3 {
-		margin-top: 120rem;
+		margin-top: 80rem;
 		text-transform: uppercase;
 		text-align: center;
 		font-weight: 500;

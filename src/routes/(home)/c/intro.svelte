@@ -59,6 +59,8 @@
 		border: 1px solid black;
 		@media (width < 770px) {
 			font-size: 12rem;
+			width: 240rem;
+			text-align: center;
 		}
 	}
 	a:hover {
