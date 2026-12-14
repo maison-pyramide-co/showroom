@@ -51,6 +51,7 @@
 					</li>
 				{/each}
 			</ul>
+			<a href="/services" class="btn">View all Services</a>
 		</div>
 		<div class="swiper">
 			<div class="swiper-wrapper">
@@ -134,7 +135,6 @@
 		left: 56rem;
 		top: 50%;
 		transform: translateY(-50%);
-		height: 260rem;
 
 		@media (width < 770px) {
 			order: 3;
@@ -142,7 +142,6 @@
 			width: unset;
 			transform: unset;
 			margin-top: 32rem;
-			height: unset;
 		}
 	}
 	.services h3 {
@@ -155,8 +154,10 @@
 	}
 	ul {
 		margin-top: 16rem;
+		height: 100rem;
 		@media (width < 770px) {
 			margin-top: 24rem;
+			height: unset;
 		}
 	}
 	li {
@@ -165,6 +166,18 @@
 		line-height: 1.3;
 		@media (width < 770px) {
 			font-size: 12rem;
+		}
+	}
+	.services .btn {
+		width: fit-content;
+		display: block;
+		margin-top: 24rem;
+		font-size: 12rem;
+		padding: 4rem 32rem;
+		border: 1px solid black;
+		border-radius: 100rem;
+		@media (width < 770px) {
+			margin-inline: auto;
 		}
 	}
 	.services p {

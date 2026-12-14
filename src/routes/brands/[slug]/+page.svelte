@@ -125,12 +125,12 @@
 		color: white;
 	}
 	h3 {
-		margin-top: 80rem;
+		margin-top: 40rem;
 		text-transform: uppercase;
 		text-align: center;
 		font-weight: 500;
 		@media (width < 770px) {
-			margin-top: 80rem;
+			/* margin-top: 80rem; */
 		}
 	}
 	ul {
