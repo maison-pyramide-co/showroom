@@ -112,6 +112,9 @@
 		transform-origin: center;
 		transition: transform 0.4s cubic-bezier(0.65, 0, 0.35, 1);
 	}
+	header:has(button.open) {
+		mix-blend-mode: difference !important;
+	}
 
 	button.open .y:first-of-type {
 		transform: translateY(calc(var(--gap) / 2 + var(--line-h) / 2)) rotate(35deg);
