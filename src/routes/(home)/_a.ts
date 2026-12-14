@@ -34,22 +34,6 @@ const heroA = (q: gsap.utils.SelectorFunc) => {
 	return tl;
 };
 
-/*
-const brandsA = () => {
-	const $imgs = gsap.utils.toArray('#s-brands img');
-	gsap.from($imgs, {
-		autoAlpha: 0,
-		duration: 1,
-		ease: 'power4.out',
-		stagger: 0.4,
-		scrollTrigger: {
-			trigger: '#s-brands .t',
-			start: 'top 90%'
-		}
-	});
-};
-*/
-
 const animation = (page: HTMLElement) => {
 	let ctx: gsap.Context | null = null;
 	let destroyed = false;

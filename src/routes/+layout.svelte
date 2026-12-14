@@ -18,14 +18,16 @@
 	const setBlend = (on: boolean) => gsap.set('#h', { mixBlendMode: on ? 'difference' : 'normal' });
 
 	$effect(() => {
-		if (!isHome) {
-			setBlend(true);
-			return;
-		}
+		// if (!isHome) {
+		// 	setBlend(true);
+		// 	return;
+		// }
 
-		setBlend(false);
+		setBlend(true);
 		let st: ScrollTrigger | undefined;
 		let cancelled = false;
+
+		/*
 
 		tick().then(() => {
 			requestAnimationFrame(() => {
@@ -41,6 +43,7 @@
 			});
 		});
 
+		*/
 		return () => {
 			cancelled = true;
 			st?.kill();
