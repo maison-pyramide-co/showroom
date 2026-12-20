@@ -1,4 +1,6 @@
 <script lang="ts">
+	import Accordion from './accordion.svelte';
+
 	const { service, id } = $props();
 </script>
 
@@ -9,17 +11,21 @@
 
 	<div class="b">
 		<h2>{service.name}</h2>
-		<p>{service.description}</p>
-		<!-- <ul>
-			{#each service.services as srvc, i}
-				<li class="service">
-					<span>
-						0{i + 1}
-					</span>
-					{srvc}
-				</li>
-			{/each}
-		</ul> -->
+		<div>
+			<p>{service.description}</p>
+			<Accordion>
+				<ul>
+					{#each service.services as srvc, i}
+						<li class="service">
+							<span>
+								0{i + 1}
+							</span>
+							{srvc}
+						</li>
+					{/each}
+				</ul>
+			</Accordion>
+		</div>
 	</div>
 </div>
 
@@ -80,7 +86,7 @@
 		gap: 8rem;
 	}
 	li {
-		font-size: 20rem;
+		font-size: 16rem;
 		line-height: 1.2;
 		text-transform: capitalize;
 		display: flex;
