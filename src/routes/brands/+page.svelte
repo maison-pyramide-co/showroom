@@ -12,12 +12,22 @@
 		activeCategory = cat;
 	};
 
-	let filteredBrands = $derived(
-		(activeCategory && activeCategory !== 'all'
-			? brands.filter((b) => b.category.includes(activeCategory.replace(/\s/g, '')))
-			: brands
-		).toSorted((a, b) => a.name.localeCompare(b.name))
-	);
+	// let filteredBrands = $derived(
+	// 	(activeCategory && activeCategory !== 'all'
+	// 		? brands.filter((b) => b.category.includes(activeCategory.replace(/\s/g, '')))
+	// 		: brands
+	// 	).toSorted((a, b) => a.name.localeCompare(b.name))
+	// );
+	let filteredBrands = $derived.by(() => {
+		const isAll = !activeCategory || activeCategory === 'all';
+
+		if (isAll) {
+			return brands.toSorted((a, b) => a.name.localeCompare(b.name));
+		}
+
+		const key = activeCategory.replace(/\s/g, '');
+		return brands.filter((b) => b.category.includes(key));
+	});
 
 	let imgs: HTMLImageElement[] = [];
 	let srcs = $state(['', '']);

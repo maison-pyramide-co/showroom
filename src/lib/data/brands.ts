@@ -90,7 +90,7 @@ const raw: Brand[] = [
 	},
 	{
 		id: 2,
-		name: 'Morphine',
+		name: 'Morphine Archive',
 		category: ['rtw'],
 		joorLink: '',
 		image: morphine,
@@ -138,19 +138,12 @@ const raw: Brand[] = [
 		description: `Founded in 1951 by Sergio Rossi, who learned the craft from his shoemaker father, the house is one of the great names in Italian luxury footwear. Its shoes are still made in San Mauro Pascoli, in the heart of Romagna, where the brand's artisans pass their expertise from one generation to the next.`
 	},
 	{
-		id: 6,
-		name: "L'Atelier Nawbar",
-		image: nawbar,
-		category: ['jwl'],
-		joorLink: 'https://www.jooraccess.com/lateliernawbar',
-		description: `L'Atelier Nawbar is a fine jewelry house rooted in a family tradition that began in Beirut's gold souk in 1891. Sisters Tania and Dima, the fourth generation of Nawbar jewelers, bring a contemporary edge to this heritage.`
-	},
-	{
-		id: 7,
-		name: 'EÉRA',
-		image: eera,
-		category: ['jwl'],
-		description: `Founded in Milan by Chiara Capitani and Romy Blanga, EÉRA redefines fine jewelry through bold, architectural designs inspired by industrial forms. Combining traditional Italian craftsmanship with a contemporary fashion sensibility, the house creates modern heirlooms in precious metals and natural stones, blending refined luxury with an unconventional, playful spirit.`
+		id: 13,
+		name: 'Pedro Garcia',
+		image: pedro,
+		category: ['ftw/acc'],
+		joorLink: '',
+		description: `Pedro Garcia is a Spanish footwear brand rooted in a family shoemaking tradition dating back to 1925. Handcrafted in Elda, Spain, the brand combines artisanal expertise, refined materials and contemporary design to create timeless shoes and accessories with a distinctly modern Mediterranean spirit.`
 	},
 	{
 		id: 12,
@@ -160,6 +153,38 @@ const raw: Brand[] = [
 		joorLink: '',
 		description: `Made in Tuscany, Ilio Smeraldo reimagines the traditional Venetian furlana through a playful, contemporary lens. Combining Italian artisanal craftsmanship with unexpected colors, textures and distinctive details, the brand creates eclectic footwear that celebrates individuality, self-expression and effortless style, bringing a fresh perspective to Italian shoemaking heritage.`
 	},
+	{
+		id: 6,
+		name: "L'Atelier Nawbar",
+		image: nawbar,
+		category: ['jwl'],
+		joorLink: 'https://www.jooraccess.com/lateliernawbar',
+		description: `L'Atelier Nawbar is a fine jewelry house rooted in a family tradition that began in Beirut's gold souk in 1891. Sisters Tania and Dima, the fourth generation of Nawbar jewelers, bring a contemporary edge to this heritage.`
+	},
+	{
+		id: 21,
+		name: 'Okhtein',
+		image: okhtein,
+		category: ['jwl'],
+		joorLink: '',
+		description: `Okhtein, "two sisters" in Arabic, was founded in Cairo by Aya and Mounaz Abdelraouf. Known for sculptural bags in metal and leather, the house now brings the same bold language to fine jewelry.`
+	},
+	{
+		id: 7,
+		name: 'EÉRA',
+		image: eera,
+		category: ['jwl'],
+		description: `Founded in Milan by Chiara Capitani and Romy Blanga, EÉRA redefines fine jewelry through bold, architectural designs inspired by industrial forms. Combining traditional Italian craftsmanship with a contemporary fashion sensibility, the house creates modern heirlooms in precious metals and natural stones, blending refined luxury with an unconventional, playful spirit.`
+	},
+	{
+		id: 20,
+		name: 'Levuma',
+		image: levuma,
+		category: ['jwl'],
+		joorLink: '',
+		description: `Founded in Antwerp by Ali Khalil, LEVUMA is a high jewelry maison rooted in a family diamond heritage that began in the 1930s. Named after a village in Sierra Leone, the house combines traditional craftsmanship and exceptional stones with a contemporary approach to design.`
+	},
+
 	{
 		id: 17,
 		name: 'K Salamoon',
@@ -175,23 +200,7 @@ const raw: Brand[] = [
 		category: ['jwl'],
 		joorLink: '',
 		description: `Made in Spain, LeHona redefines fine jewelry through its philosophy of “Jewellbeing”, celebrating individuality, self-expression and inner strength. Inspired by the spirit of the lioness, each creation is designed as a meaningful reminder to embrace authenticity, live in the present and celebrate the beauty of being true to oneself.`
-	},
-	{
-		id: 20,
-		name: 'Levuma',
-		image: levuma,
-		category: ['jwl'],
-		joorLink: '',
-		description: `Founded in Antwerp by Ali Khalil, LEVUMA is a high jewelry maison rooted in a family diamond heritage that began in the 1930s. Named after a village in Sierra Leone, the house combines traditional craftsmanship and exceptional stones with a contemporary approach to design.`
-	},
-	{
-		id: 21,
-		name: 'Okhtein',
-		image: okhtein,
-		category: ['jwl'],
-		joorLink: '',
-		description: `Okhtein, "two sisters" in Arabic, was founded in Cairo by Aya and Mounaz Abdelraouf. Known for sculptural bags in metal and leather, the house now brings the same bold language to fine jewelry.`
-	},
+	}
 
 	// {
 	// 	id: 22,

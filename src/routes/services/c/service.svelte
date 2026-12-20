@@ -3,15 +3,14 @@
 </script>
 
 <div class="srvc">
-	<h2>{service.name}</h2>
-	<p>{service.description}</p>
+	<figure>
+		<img src={service.image} alt={service.name} />
+	</figure>
 
 	<div class="b">
-		<figure>
-			<img src={service.image} alt={service.name} />
-		</figure>
-
-		<ul>
+		<h2>{service.name}</h2>
+		<p>{service.description}</p>
+		<!-- <ul>
 			{#each service.services as srvc, i}
 				<li class="service">
 					<span>
@@ -20,19 +19,23 @@
 					{srvc}
 				</li>
 			{/each}
-		</ul>
+		</ul> -->
 	</div>
 </div>
 
 <style>
 	.srvc {
-		padding-inline: 60rem 48rem;
+		padding-inline: 20rem;
 		@media (width < 770px) {
 			padding-inline: var(--p-i);
 		}
 	}
+	.srvc:last-child {
+		margin-top: 60rem;
+	}
 
 	h2 {
+		max-width: 650rem;
 		flex-shrink: 0;
 		text-transform: uppercase;
 		font-size: 40rem;
@@ -44,7 +47,6 @@
 	}
 
 	p {
-		margin-top: 24rem;
 		font-size: 20rem;
 		line-height: 1.2;
 		@media (width < 770px) {
@@ -53,10 +55,10 @@
 	}
 
 	.b {
-		margin-top: 48rem;
+		margin-top: 24rem;
 		display: flex;
-		align-items: flex-end;
-		gap: 60rem;
+		align-items: flex-start;
+		gap: 24rem;
 		@media (width < 770px) {
 			flex-direction: column;
 			align-items: unset;
@@ -65,8 +67,8 @@
 	}
 
 	figure {
-		width: 700rem;
-		aspect-ratio: 5/3;
+		width: 650rem;
+		aspect-ratio: 5/5.5;
 		@media (width < 770px) {
 			width: unset;
 		}
