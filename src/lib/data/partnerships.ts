@@ -29,10 +29,10 @@ const partnerships = [
 			'Our partnership with Mercedes-Benz Fashion Week Madrid connects Spanish designers with buyers, editors and industry leaders across the Middle East, Europe and the UK. Through the MP Showroom Prize, selected designers gain Paris market access and strategic guidance on commercial potential, creative identity and responsible design.',
 		client: 'IFEMA MADRID',
 		services: [
-			'Brand Strategy & Development',
-			'Showroom Representation & Sales',
 			'Buyer Relations',
 			'Guest List Management',
+			'Brand Strategy & Development',
+			'Showroom Representation & Sales',
 			'Jury, selection & awards programme support'
 		],
 		country: 'SPAIN',
@@ -46,14 +46,30 @@ const partnerships = [
 			'For Riyadh Fashion Week 2024, we led showroom operations, sales and guest management across the six-day programme, connecting Saudi designers with international buyers, media and cultural talent.',
 		client: 'SAUDI FASHION COMMISSION',
 		services: [
-			'Showroom Representation & Sales',
 			'Buyer Relations',
 			'Guest List Management',
-			'Showroom Operations'
+			'Showroom Operations',
+			'Showroom Representation & Sales'
 		],
 		country: 'SAUDI ARABIA',
 		image: p3,
 		width: 540
+	},
+	{
+		id: 5,
+		name: 'THE JEWELRY EDIT',
+		description:
+			'Every year, in partnership with Couture Las Vegas, we bring The MP Showroom Jewelry Edit to the show: a curated multi-brand space presenting exciting emerging jewelry brands from around the world to the show’s international buyers.',
+		client: 'THE COUTURE SHOW',
+		country: 'LAS VEGAS',
+		services: [
+			'Brand Curation',
+			'Showroom Operation',
+			'Seasonal market programming',
+			'Buyer relations & order management',
+			'International showcases & market activations'
+		],
+		image: p5
 	},
 	{
 		id: 4,
@@ -69,16 +85,6 @@ const partnerships = [
 		country: 'QATAR',
 		image: p4,
 		width: 540
-	},
-	{
-		id: 5,
-		name: 'THE JEWELRY EDIT',
-		description:
-			'Every year, in partnership with Couture Las Vegas, we bring The MP Showroom Jewelry Edit to the show: a curated multi-brand space presenting exciting emerging jewelry brands from around the world to the show’s international buyers.',
-		client: 'THE COUTURE SHOW',
-		country: 'LAS VEGAS',
-		services: ['Showroom Representation & Sales', 'Brand Curation', 'Showroom Operation'],
-		image: p5
 	}
 ];
 

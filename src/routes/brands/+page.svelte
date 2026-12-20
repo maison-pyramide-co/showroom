@@ -121,11 +121,16 @@
 		font-size: 20rem;
 		font-weight: 500;
 		text-transform: uppercase;
+		opacity: 0.7;
 		@media (width < 770px) {
 			font-size: 15rem;
 		}
 	}
+	button:hover {
+		opacity: 1;
+	}
 	button.active {
+		opacity: 1;
 		font-weight: bold;
 	}
 	ul {
