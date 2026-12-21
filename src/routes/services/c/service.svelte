@@ -1,6 +1,5 @@
 <script lang="ts">
 	import Accordion from './accordion.svelte';
-
 	const { service, id } = $props();
 </script>
 
@@ -39,7 +38,6 @@
 	.srvc:last-child {
 		margin-top: 60rem;
 	}
-
 	h2 {
 		max-width: 650rem;
 		flex-shrink: 0;
@@ -51,7 +49,6 @@
 			font-size: 24rem;
 		}
 	}
-
 	p {
 		font-size: 20rem;
 		line-height: 1.2;
@@ -59,7 +56,6 @@
 			font-size: 16rem;
 		}
 	}
-
 	.b {
 		margin-top: 24rem;
 		display: flex;
@@ -71,7 +67,6 @@
 			gap: 40rem;
 		}
 	}
-
 	figure {
 		width: 650rem;
 		aspect-ratio: 5/5.5;
@@ -79,11 +74,14 @@
 			width: unset;
 		}
 	}
-
 	ul {
+		padding-left: 48rem;
 		display: flex;
 		flex-direction: column;
 		gap: 8rem;
+		@media (width < 770px) {
+			padding-left: unset;
+		}
 	}
 	li {
 		font-size: 16rem;
