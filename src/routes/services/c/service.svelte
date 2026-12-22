@@ -34,6 +34,7 @@
 		display: flex;
 		@media (width < 770px) {
 			padding-inline: var(--p-i);
+			flex-direction: column !important;
 		}
 	}
 	.srvc:last-child {
@@ -47,16 +48,18 @@
 		line-height: 1;
 		font-weight: 600;
 		@media (width < 770px) {
+			margin-top: 24rem;
 			font-size: 24rem;
 		}
 	}
 	p {
-		width: 560rem;
+		max-width: 560rem;
 		margin-top: 56rem;
 		font-size: 20rem;
 		line-height: 1.2;
 		@media (width < 770px) {
 			font-size: 16rem;
+			margin-top: 40rem;
 		}
 	}
 	.b {
@@ -64,10 +67,11 @@
 		padding-left: 90rem;
 		padding-top: 90rem;
 		@media (width < 770px) {
+			padding: 0;
 		}
 	}
 	figure {
-		width: 680rem;
+		max-width: 680rem;
 		flex-shrink: 0;
 		aspect-ratio: 5/5.5;
 		@media (width < 770px) {
@@ -81,6 +85,7 @@
 		flex-direction: column;
 		gap: 8rem;
 		@media (width < 770px) {
+			margin-top: 40rem;
 			padding-left: unset;
 		}
 	}

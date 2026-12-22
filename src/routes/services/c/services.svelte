@@ -20,7 +20,7 @@
 		/* padding-top: 120rem; */
 		/* padding-top: 24rem; */
 		@media (width < 770px) {
-			/* padding-top: 48rem; */
+			padding-top: 48rem;
 		}
 	}
 	figure {
@@ -29,7 +29,7 @@
 		position: relative;
 		object-position: top;
 		@media (width < 770px) {
-			/* margin-block: 56rem; */
+			margin-block: 48rem;
 		}
 	}
 	figcaption {
