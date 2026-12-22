@@ -12,34 +12,35 @@
 		<h2>{service.name}</h2>
 		<div>
 			<p>{service.description}</p>
-			<Accordion>
-				<ul>
-					{#each service.services as srvc, i}
-						<li class="service">
-							<span>
-								0{i + 1}
-							</span>
-							{srvc}
-						</li>
-					{/each}
-				</ul>
-			</Accordion>
+			<!-- <Accordion> -->
+			<ul>
+				{#each service.services as srvc, i}
+					<li class="service">
+						<span>
+							0{i + 1}
+						</span>
+						{srvc}
+					</li>
+				{/each}
+			</ul>
+			<!-- </Accordion> -->
 		</div>
 	</div>
 </div>
 
 <style>
 	.srvc {
-		padding-inline: 20rem;
+		/* padding-inline: 20rem; */
+		display: flex;
 		@media (width < 770px) {
 			padding-inline: var(--p-i);
 		}
 	}
 	.srvc:last-child {
-		margin-top: 60rem;
+		flex-direction: row-reverse;
 	}
 	h2 {
-		max-width: 650rem;
+		max-width: 580rem;
 		flex-shrink: 0;
 		text-transform: uppercase;
 		font-size: 40rem;
@@ -50,6 +51,8 @@
 		}
 	}
 	p {
+		width: 560rem;
+		margin-top: 56rem;
 		font-size: 20rem;
 		line-height: 1.2;
 		@media (width < 770px) {
@@ -57,24 +60,22 @@
 		}
 	}
 	.b {
-		margin-top: 24rem;
-		display: flex;
-		align-items: flex-start;
-		gap: 24rem;
+		width: 100%;
+		padding-left: 90rem;
+		padding-top: 90rem;
 		@media (width < 770px) {
-			flex-direction: column;
-			align-items: unset;
-			gap: 40rem;
 		}
 	}
 	figure {
-		width: 650rem;
+		width: 680rem;
+		flex-shrink: 0;
 		aspect-ratio: 5/5.5;
 		@media (width < 770px) {
 			width: unset;
 		}
 	}
 	ul {
+		margin-top: 80rem;
 		padding-left: 48rem;
 		display: flex;
 		flex-direction: column;
