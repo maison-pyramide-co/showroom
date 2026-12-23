@@ -50,7 +50,12 @@
 
 <svelte:head>
 	<link rel="icon" href={favicon} />
-	<title>MP SHOWROOM</title>
+	<title>MAISON PYRAMIDE SHOWROOM</title>
+	<meta
+		name="description"
+		content="We represent and connect emerging and established designers in contemporary womenswear, jewelry
+		and accessories with the world’s leading retailers."
+	/>
 </svelte:head>
 
 <Header />
